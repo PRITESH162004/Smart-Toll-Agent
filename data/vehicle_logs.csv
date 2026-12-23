@@ -1,0 +1,9 @@
+Timestamp, Event_Type, Posted_Limit, Actual_Speed, Details 
+11:15, Parking_Violation,,,Stationary vehicle blocking the Emergency Ward entrance
+09:00, Normal_Driving,50,45,Cruising through the local market zone
+
+16:45, Turning_Violation,,,Swerved right into a parking lane without a blinker 
+
+11:15, Parking_Violation,,,Stationary vehicle blocking the Emergency Ward entrance
+
+08:30, Honking_Violation,,,Excessive horn blowing right outside the Primary School gate
